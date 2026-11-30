@@ -14,7 +14,7 @@ export function Footer() {
                 src={STUDIO_CONFIG.brand.logoImage}
                 alt="HIPSTER TATTOOZ logo"
                 referrerPolicy="no-referrer"
-                className="h-12 w-auto object-contain mix-blend-lighten"
+                className="h-14 sm:h-18 w-auto object-contain mix-blend-lighten"
               />
             </a>
             <p className="text-sm text-[#B3B0A8] max-w-sm leading-relaxed">

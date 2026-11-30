@@ -20,7 +20,7 @@ export function HeroSection() {
           className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/65 to-[#0A0A0A]/30"
         />
 
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 pt-24 pb-14 sm:pt-28 sm:pb-20 lg:py-24">
           <div className="max-w-3xl">
             <p className="text-xs sm:text-sm font-medium tracking-[0.2em] text-[#C8A26A] mb-3">
               {STUDIO_CONFIG.brand.name} · KOZHIKODE STUDIO &amp; SCHOOL
