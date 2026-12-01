@@ -27,9 +27,14 @@ export default function App() {
     const placementMap: Record<string, string> = {
       'Outer Forearm': 'Forearm (Inner / Outer)',
       'Inner Forearm': 'Forearm (Inner / Outer)',
+      'Forearm Band': 'Forearm (Inner / Outer)',
+      'Full Forearm': 'Forearm (Inner / Outer)',
       'Forearm Wrap': 'Forearm (Inner / Outer)',
       'Upper Arm': 'Upper Arm / Half Sleeve',
       'Upper Back / Shoulder': 'Upper Back / Shoulder Blade',
+      'Full Chest': 'Chest / Sternum',
+      'Chest / Collarbone': 'Chest / Sternum',
+      'Full Back': 'Full Back / Spine',
     };
 
     setPrefilledPlacement(placementMap[work.placement] || STUDIO_CONFIG.placements[0]);

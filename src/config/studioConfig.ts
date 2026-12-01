@@ -187,6 +187,66 @@ export const STUDIO_CONFIG = {
         'Vibrant red-and-orange monarch butterfly tattooed on the upper chest featuring realistic soft drop shadow depth, dark stippled wing border details, and delicate fine-line antennae.',
       image: '/assets/aistudio/1001536217__1__72a6cc83.jpeg',
     },
+    {
+      id: 'kraken-octopus-forearm',
+      title: 'Whip-Shaded Kraken & Octopus',
+      style: 'Black & Grey Realism',
+      placement: 'Full Forearm',
+      dimensions: '9 × 4.5 in',
+      sessionTime: '6 Hours',
+      artist: 'Vishnu',
+      summary:
+        'Stippled and whip-shaded black-ink octopus flowing down the forearm, featuring organic mantle textures, curling tentacles, and crisp suction-cup detail.',
+      image: '/assets/aistudio/Picsart_26-11-08_04-59-23-318_590f15cf.jpeg',
+    },
+    {
+      id: 'crimson-phoenix-chest',
+      title: 'Crimson Phoenix Chest Spread',
+      style: 'Neo-Traditional',
+      placement: 'Full Chest',
+      dimensions: '12 × 14 in',
+      sessionTime: '9 Hours',
+      artist: 'Vishnu',
+      summary:
+        'Expansive chest and sternum phoenix in bold crimson, flame orange, and deep charcoal ink, featuring symmetrical outstretched wings and sweeping tail plumes.',
+      image: '/assets/aistudio/VYGA7785__1__2.JPG_88eb70d3.jpeg',
+    },
+    {
+      id: 'warrior-maiden-predator-sleeve',
+      title: 'Warrior Maiden & Predator Gaze',
+      style: 'Black & Grey Realism',
+      placement: 'Outer Forearm',
+      dimensions: '9.5 × 4.5 in',
+      sessionTime: '8 Hours',
+      artist: 'Vishnu',
+      summary:
+        'High-contrast black-and-grey realism forearm sleeve pairing a detailed warrior portrait in geometric headgear with piercing predator eyes framed through sharp negative-space breaks.',
+      image: '/assets/aistudio/IMG_4981_2dbef3bd.jpeg',
+    },
+    {
+      id: 'fallen-angel-full-back',
+      title: 'Fallen Angel Full-Back Spread',
+      style: 'Black & Grey Realism',
+      placement: 'Full Back',
+      dimensions: '18 × 16 in',
+      sessionTime: '16 Hours',
+      artist: 'Vishnu',
+      summary:
+        'Monumental full-back black-and-grey realism piece featuring a sculpted winged figure centered between symmetrical feathered wings, draped garments, and custom nape lettering.',
+      image: '/assets/aistudio/Picsart_26-10-06_10-17-30-651__1__13b57798.jpeg',
+    },
+    {
+      id: 'loyal-companion-portrait',
+      title: 'Loyal Companion Portrait & Forest Path',
+      style: 'Black & Grey Realism',
+      placement: 'Full Forearm',
+      dimensions: '9.5 × 4.5 in',
+      sessionTime: '8 Hours',
+      artist: 'Vishnu',
+      summary:
+        'Layered black-and-grey realism forearm tribute stacking two detailed Labrador portraits framed by pine silhouettes and a silhouetted figure walking with their dog at the wrist.',
+      image: '/assets/aistudio/Screenshot_2026-09-07-06-30-16-46_965bbf4d18d205f782c6b8409c5773a4__3___1__eb264cf7.jpeg',
+    },
   ] satisfies TattooPortfolioItem[],
 
   rates: [
